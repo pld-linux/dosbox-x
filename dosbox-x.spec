@@ -4,12 +4,12 @@
 Summary:	DOS Emulator
 Summary(pl.UTF-8):	Emulator DOS-a
 Name:		dosbox-x
-Version:	2026.10.01
-Release:	2
+Version:	2026.12.01
+Release:	1
 License:	GPL v2+
 Group:		Applications/Emulators
 Source0:	https://github.com/joncampbell123/dosbox-x/archive/refs/tags/%{name}-v%{version}.tar.gz
-# Source0-md5:	8f151f2438f7f970f6e790b4e46b4b6d
+# Source0-md5:	2828e31f0884399d83177ca451c503f9
 URL:		https://dosbox-x.com/
 BuildRequires:	SDL2-devel
 BuildRequires:	SDL2_image-devel
